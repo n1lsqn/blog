@@ -59,3 +59,9 @@ MAのMerge AnimatorにはlayerPriorityという設定があって、マージ時
 NDMF/MAは便利だが、「ビルド時に何が起きているか」を知らないと、壊れたときに手がかりがエディタ上に何もない。レイヤー順序とパラメータ生成の2点だけでも押さえておくと、だいぶ見通しが良くなるらしい。
 
 DissolveToggle自体は[VYRA](https://vyra.booth.pm/)の製品で、条件モードはその拡張として開発中のもの。仕様が固まったらまた書く。
+
+■ 関連記事
+
+- [同期パラメータ256bitの節約術](/2026/12/vrchat-synced-parameter-256bit-saving/)
+- [Write Defaults ON/OFFの実務メモ](/2026/12/write-defaults-on-off-practice/)
+- [Editor拡張のUIはInspectorに寄せた方が楽だった話](/2026/12/unity-editor-inspector-ui-design/)

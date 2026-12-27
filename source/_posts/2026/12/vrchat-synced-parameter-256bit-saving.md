@@ -60,3 +60,9 @@ tags:
 256bitは意外とすぐ埋まる。衣装、髪、アクセサリ、表情、ギミックを全部載せると、IntとFloatが8bitずつ効いてくる。最初から「選択肢が少ないIntはbitWidthを絞る」「未使用は同期しない」を習慣にしておくと、後で277bitを見て青ざめずに済むらしい。
 
 パラメータ周りの生成や整理は、[VYRA](https://vyra.booth.pm/)のツールでも触っている領域なので、また別の記事で書くかもしれない。
+
+■ 関連記事
+
+- [NDMF/Modular Avatarのビルド時処理とレイヤー優先順位](/2026/12/ndmf-modular-avatar-build-processing/)
+- [Write Defaults ON/OFFの実務メモ](/2026/12/write-defaults-on-off-practice/)
+- [41アバター対応ツールの回帰検証を自動化したメモ](/2026/12/addgf-41-avatars-regression/)

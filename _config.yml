@@ -5,7 +5,7 @@
 # Site
 title: Seaslug
 subtitle: ''
-description: ''
+description: 'VRChat向けUnityツール「VYRA」の開発と、自宅サーバー（Proxmox/Misskey/GitLab）やAIエージェント運用の技術メモ。'
 keywords:
 author: n1lsqn
 language: ja
@@ -29,6 +29,7 @@ i18n_dir: :lang
 skip_render:
   - "assets/**"
   - "google480bf22ea10a16ab.html"
+  - "robots.txt"
 
 # Writing
 new_post_name: :title.md # File name of new posts

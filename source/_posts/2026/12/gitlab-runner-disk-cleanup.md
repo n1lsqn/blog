@@ -65,3 +65,9 @@ docker volume prune
 あと、単一ランナー運用では「CIが遅い」と「CIが止まっている」の区別がつきにくい。キュー待ち15〜60分が平常運転だと、止まっていてもしばらく気づかない。ジョブのpending時間が異常に長いときは、まずランナーの生存とディスクを見る、というチェックリストを自分用に作っておくとよさそうである。
 
 セルフホストは自由な代わりに、こういう地味な掃除も全部自分の仕事になる。キャッシュは便利だが、掃除まで含めて運用らしい。
+
+■ 関連記事
+
+- [UnityツールのCIでunitypackageを自動生成・検証する仕組みメモ](/2026/12/gitlab-ci-unitypackage-automation/)
+- [Misskey自前インスタンスを2026.11.0へ上げて、CIをGitLabに移した話](/2026/12/misskey-selfhost-update-gitlab-ci/)
+- [ProxmoxでMinecraftサーバーを複数動かすときの負荷対策メモ](/2026/12/proxmox-minecraft-multiple-servers/)

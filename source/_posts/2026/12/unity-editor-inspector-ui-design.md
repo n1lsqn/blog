@@ -58,3 +58,9 @@ VYRAでは既に、AIっぽいUIを避けるためのUnslop基準と、agent-cor
 それから、メニューのネスト。製品が増えるとカテゴリ分けしたくなるが、階層が深くなるほど目的の項目に届くまでの操作が増える。「VYRA > 製品名」で完結する形は、製品数が増えても探しやすさが落ちにくい。
 
 Editorウィンドウ単独の製品を作らない理由は、結局のところ、対象から離れた場所に状態を持たせたくないから。設定コンポーネントとInspectorに寄せると、対象、設定、操作が同じ場所にそろう。その一体感が、使う側の迷いと作る側の二重実装を同時に減らしてくれた。
+
+■ 関連記事
+
+- [NDMF/Modular Avatarのビルド時処理とレイヤー優先順位](/2026/12/ndmf-modular-avatar-build-processing/)
+- [BOOTHとGumroadで同じUnityツールを売るときの価格・素材・文言の使い分けメモ](/2026/12/booth-gumroad-unity-tool-pricing/)
+- [UnityツールのCIでunitypackageを自動生成・検証する仕組みメモ](/2026/12/gitlab-ci-unitypackage-automation/)
